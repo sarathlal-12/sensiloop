@@ -1,0 +1,13 @@
+node_modules/
+dist/
+app/src-tauri/target/
+app/src-tauri/gen/
+app/src-tauri/resources/
+sensor-helper/bin/
+sensor-helper/obj/
+sensor-helper/publish/
+samples/
+release-notes.md
+*.log
+.claude/
+dist/

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024">
+  <!-- Sensiloop mark: SpotVault family look (ink tile, bone stroke, red accent). A sensor loop holding a pulse. -->
+  <rect width="100" height="100" rx="26" fill="#111111"/>
+  <circle cx="50" cy="50" r="25" fill="none" stroke="#ECEAE6" stroke-width="8.5"/>
+  <path d="M32.5 51.5 H40.5 L45.5 39 L53.5 62 L58.5 51.5 H67.5" fill="none" stroke="#E0403B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
